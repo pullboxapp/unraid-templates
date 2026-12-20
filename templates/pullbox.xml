@@ -31,9 +31,9 @@ If you plan to install the optional direct-download providers, create a user-def
   <Date>2026-08-27</Date>
   <License>GPL-3.0-or-later</License>
 
-  <Screenshot>https://pullbox.app/screenshots/pulllist-management.webp</Screenshot>
-  <Screenshot>https://pullbox.app/screenshots/whats-new.webp</Screenshot>
-  <Screenshot>https://pullbox.app/media/docs/reader-desktop.webp</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/pullboxapp/unraid-templates/main/images/pullbox-screenshot.webp</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/pullboxapp/unraid-templates/main/images/pullbox-screenshot-2.webp</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/pullboxapp/unraid-templates/main/images/pullbox-screenshot-3.webp</Screenshot>
 
   <Config Name="WebUI Port" Target="8585" Default="8585" Mode="tcp" Description="Host port for the Pullbox web interface." Type="Port" Display="always" Required="true" Mask="false">8585</Config>
   <Config Name="Data (appdata)" Target="/data" Default="/mnt/user/appdata/pullbox" Mode="rw" Description="Durable Pullbox state: config.xml, database, logs, backups, and temporary files. Configure the appdata share to use a cache pool. The path must be writable by UID 65532." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/pullbox</Config>
